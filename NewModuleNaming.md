@@ -19,7 +19,7 @@ A core description file can have the the following formats.
         [main]
         name = <vendor>:<library>:<name>[@<version>]
 
-* Compatibility name format (vendor, library are None then):
+* Compatibility name format (vendor, library are None then):_I propose using "" (empty string) instead of None //olofk_
 
         [main]
         name = <name>
@@ -28,7 +28,7 @@ A core description file can have the the following formats.
 
 Dependencies can be expressed:
 
-* By name (compatibility), only local directories will be searched:
+* By name (compatibility), only local directories will be searched: _Why only local directories? //olofk_
 
         depend = <name>
 
