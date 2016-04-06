@@ -4,7 +4,7 @@ Welcome to the fusesoc wiki!
 * [[Directories|Directories]]
 * [[Generators|Generators]]
 
-== Future work ==
-* Property API
-* Multiple testbenches
-* Improved versioning
+## Future work ##
+* [[Property API|PropertyAPI]]
+* [[Multiple testbenches|MultipleTestbenches]]
+* [[Improved versioning|Versioning]]
