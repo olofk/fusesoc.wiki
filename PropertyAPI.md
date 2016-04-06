@@ -1,0 +1,1 @@
+The property API will make it possible to ask FuseSoC about internal details of the cores. The intended users for this are external tools and script hooks 
