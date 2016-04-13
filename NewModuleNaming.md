@@ -19,7 +19,7 @@ A core description file can have the the following formats.
         [main]
         name = <vendor>:<library>:<name>[@<version>]
 
-* Compatibility name format (vendor, library are None then):_I propose using "" (empty string) instead of None //olofk_
+* Compatibility name format (vendor, library are empty then):
 
         [main]
         name = <name>
