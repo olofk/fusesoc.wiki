@@ -8,3 +8,4 @@ Welcome to the fusesoc wiki!
 * [[Property API|PropertyAPI]]
 * [[Multiple testbenches|MultipleTestbenches]]
 * [[Improved versioning|Versioning]]
+* [[Deprecate .system files|DeprecateSystemFiles]]
