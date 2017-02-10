@@ -44,7 +44,7 @@ Optionally specify provider section in an external file to easier use the same c
 * sim : Dict of testbench targets
 * parameters : Dict of parameters
 
-## filesets
+## filesets[fileset]
 Name of fileset
 
 Optional subelements
@@ -52,7 +52,7 @@ Optional subelements
 * file_type : Default file type of fileset
 * depend : List of dependencies
 
-## files
+## files[_file_]
 file name relative to core root
 
 Optional subelements
@@ -75,4 +75,35 @@ Core VLNV identifier with optional range. e.g.
 * filesets : List of filesets to use for this simulation target
 * _tool(s)_ : Tool-specific sections with additionl simulator options
 
-## parameters[_parameter_
+## parameters[_parameter_]
+Name of parameter
+
+* datatype    : Data type of parameter (bool, int, str, file)
+* default     : Default value if parameter is not specified
+* description : Description string
+* paramtype   : Type of parameter (vlogparam, vlogdefine, plusarg)
+* scope       : Determines visibility when used as dependency of another core (private/public)
+
+## provider
+**TODO**
+
+## vpi
+**TODO**
+
+## dpi
+**TODO**
+
+# Open issues
+
+## Scripts
+Need to define script hooks. Should these be target-specific? Which stages need hooks? pre/post for export, setup, build, run ?
+How is information passed? env vars to scripts? Can scripts affect core files, or is this the responsibility of generators? Are scripts needed at all, or are generators enough?
+
+## Use flags
+Where are these defined? FuseSoC probably needs to define a few implicit ones, such as running `fusesoc sim --sim=icarus --testbench=de0_nano_core_tb de0_nano` will set `tool_icarus`, `flow_simulation` (not sure about that one), `target_de0_nano_core_tb`
+
+## Default simulator
+Where should this be defined? Also, how to indicate a testbench only supports a subset of simulators?
+
+
+
