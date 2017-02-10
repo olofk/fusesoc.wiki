@@ -323,3 +323,19 @@ Core that only contains C files to be used as a VPI library, or by verilator
         filesets: src vpi
         libs: elf
         #include: . ???
+
+    parameters:
+      elf-load:
+        datatype    : file
+        description : ELF file to preload to memory
+        paramtype   : plusarg
+        scope       : public
+    
+    #What to do with these???
+    #[verilator]
+    #src_files     = elf-loader.c
+    #include_files = elf-loader.h
+    #libs          = -lelf
+    
+    #[scripts]
+    #pre_build_scripts = check_libelf.sh
