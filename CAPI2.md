@@ -39,13 +39,12 @@ Optionally specify provider section in an external file to easier use the same c
 ## top-level
 * name : Core VLNV identifier
 * description : Description string
-* filesets : dict of filesets
+* filesets : dict of Fileset
 * build : Options for building FPGA image
 * sim : Dict of testbench targets
-* parameters : Dict of parameters
+* parameters : Dict of Parameter
 
-## filesets[fileset]
-Name of fileset
+## Fileset
 
 Optional subelements
 * files : list of files in fileset
@@ -75,7 +74,7 @@ Core VLNV identifier with optional range. e.g.
 * filesets : List of filesets to use for this simulation target
 * _tool(s)_ : Tool-specific sections with additionl simulator options
 
-## parameters[_parameter_]
+## Parameter
 Name of parameter
 
 * datatype    : Data type of parameter (bool, int, str, file)
